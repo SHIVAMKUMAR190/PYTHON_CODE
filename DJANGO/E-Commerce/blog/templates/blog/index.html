@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyAwesomeCart - Blog</title>
+    <link rel="stylesheet" href="{% static 'blog/index.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">MyAwesomeCart <span>Blog</span></div>
+        <nav>
+            <a href="/shop/">Shop</a>
+            <a href="/blog/" class="active">Blog</a>
+            <a href="/shop/about/">About</a>
+            <a href="/shop/contact/">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Tech Reviews, Buying Guides & Latest Updates</h1>
+        <p>Explore honest product reviews and smart shopping tips before you buy.</p>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <main class="blog-container">
+        <article class="blog-card">
+            <span class="tag">Gadgets</span>
+            <h2>Top 5 Budget Laptops for Coding & Students in 2026</h2>
+            <p class="meta">Published on Dec 2, 2026 • 4 min read</p>
+            <p class="excerpt">Looking for a reliable laptop for programming, web development, and college projects without breaking the bank? Here are our top picks...</p>
+            <a href="#" class="read-btn">Read Full Post →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="tag">Buying Guide</span>
+            <h2>How to Choose the Best Mechanical Keyboard for Programming</h2>
+            <p class="meta">Published on Nov 28, 2026 • 3 min read</p>
+            <p class="excerpt">Red, Blue, or Brown switches? Learn which switch type gives you the best typing comfort for long coding sessions...</p>
+            <a href="#" class="read-btn">Read Full Post →</a>
+        </article>
+
+        <article class="blog-card">
+            <span class="tag">Smartphones</span>
+            <h2>Best Camera Phones Under ₹20,000: Complete Comparison</h2>
+            <p class="meta">Published on Nov 20, 2026 • 5 min read</p>
+            <p class="excerpt">We tested battery life, display quality, and low-light photography across the most popular budget smartphones...</p>
+            <a href="#" class="read-btn">Read Full Post →</a>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyAwesomeCart | Built with Django</p>
+    </footer>
+
+</body>
+</html>
