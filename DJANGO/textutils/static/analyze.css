@@ -1,0 +1,114 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #06b6d4 0%, #6366f1 50%, #ec4899 100%);
+    background-size: 200% 200%;
+    animation: gradientBG 10s ease infinite;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Main Output Card Container */
+.container {
+    background: rgba(255, 255, 255, 0.96);
+    width: 100%;
+    max-width: 760px;
+    padding: 36px 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+    border-top: 6px solid #06b6d4;
+}
+
+/* Gradient Heading (Warning Fixed) */
+h1 {
+    font-size: 1.95rem;
+    background: linear-gradient(90deg, #0284c7, #7c3aed, #db2777);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 14px;
+    font-weight: 800;
+}
+
+/* Colorful Purpose Badge */
+.purpose-badge {
+    display: inline-block;
+    background: linear-gradient(90deg, #e0f2fe, #f3e8ff, #fce7f3);
+    color: #6d28d9;
+    border: 1.5px solid #c4b5fd;
+    padding: 7px 16px;
+    border-radius: 25px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* Analyzed Text Output Box */
+.output-box {
+    background: linear-gradient(135deg, #f8fafc 0%, #f5f3ff 100%);
+    border: 2px solid #c4b5fd;
+    border-left: 6px solid #8b5cf6;
+    border-radius: 12px;
+    padding: 22px;
+    min-height: 160px;
+    margin-bottom: 26px;
+    font-size: 1.08rem;
+    line-height: 1.65;
+    color: #1e1b4b;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    box-shadow: inset 0 2px 6px rgba(139, 92, 246, 0.08);
+}
+
+pre {
+    font-family: 'Consolas', 'Courier New', monospace;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    margin: 0;
+}
+
+/* Colorful Back / Home Button */
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(90deg, #06b6d4 0%, #6366f1 50%, #ec4899 100%);
+    color: #ffffff;
+    padding: 12px 26px;
+    border-radius: 12px;
+    font-size: 0.98rem;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-back:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(99, 102, 241, 0.45);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 1.55rem;
+    }
+}

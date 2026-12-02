@@ -1,13 +1,22 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Analyzing Your Text...</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyzed Text - TextUtils</title>
+    <link rel="stylesheet" href="{% static 'analyze.css' %}">
 </head>
 <body>
-    <h1>Your Analyzed Text - {{ purpose }}</h1>
-    <p>
-        <pre>{{ analyzed_text }}</pre>
-    </p>
+    <div class="container">
+        <h1>Your Analyzed Text</h1>
+        <span class="purpose-badge">Purpose: {{ purpose }}</span>
+        
+        <div class="output-box">
+            <pre>{{ analyzed_text }}</pre>
+        </div>
+
+        <a href="/" class="btn-back">← Analyze More Text</a>
+    </div>
 </body>
 </html>

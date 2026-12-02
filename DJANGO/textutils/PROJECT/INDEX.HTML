@@ -1,15 +1,41 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Text Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TextUtils - Home</title>
+    <link rel="stylesheet" href="{% static 'index.css' %}">
 </head>
 <body>
-    <h1>Welcome to the text analyzer. Enter your text below</h1>
-    <form action="/analyze" method="get">
-        <textarea name="text" style="margin: 0px; width: 721px; height: 93px;"></textarea><br>
-        <input type="checkbox" name="removepunc"> Remove Punctuations<br><br>
-        <button type="submit">Analyze Text</button>
-    </form>
+    <div class="container">
+        <h1>Welcome to TextUtils</h1>
+        <p class="subtitle">Enter your text below and choose operations to format or analyze it.</p>
+
+        <form action="/analyze" method="post">
+            {% csrf_token %}
+            <textarea name="text" placeholder="Type or paste your text here..." required></textarea>
+
+            <div class="options-grid">
+                <label class="option-item">
+                    <input type="checkbox" name="removepunc"> Remove Punctuations
+                </label>
+                <label class="option-item">
+                    <input type="checkbox" name="fullcaps"> UPPERCASE
+                </label>
+                <label class="option-item">
+                    <input type="checkbox" name="newlineremover"> New Line Remover
+                </label>
+                <label class="option-item">
+                    <input type="checkbox" name="extraspaceremover"> Extra Space Remover
+                </label>
+                <label class="option-item">
+                    <input type="checkbox" name="charcount"> Character Counter
+                </label>
+            </div>
+
+            <button type="submit" class="btn-submit">Analyze Text</button>
+        </form>
+    </div>
 </body>
 </html>

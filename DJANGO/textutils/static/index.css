@@ -1,0 +1,149 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Vibrant Multi-Color Gradient Background */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #ff6b6b 100%);
+    background-size: 200% 200%;
+    animation: gradientBG 10s ease infinite;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Main Form Card Container */
+.container {
+    background: rgba(255, 255, 255, 0.96);
+    width: 100%;
+    max-width: 760px;
+    padding: 36px 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+    border-top: 6px solid #ff6b6b;
+}
+
+/* Gradient Heading */
+/* Gradient Heading */
+h1 {
+    font-size: 2rem;
+    background: linear-gradient(90deg, #4f46e5, #ec4899, #f59e0b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+p.subtitle {
+    color: #475569;
+    font-size: 0.98rem;
+    margin-bottom: 24px;
+}
+
+/* Textarea Input Box */
+textarea {
+    width: 100%;
+    min-height: 180px;
+    padding: 16px;
+    border: 2px solid #c7d2fe;
+    border-radius: 12px;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    resize: vertical;
+    transition: all 0.25s ease;
+    margin-bottom: 22px;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #ec4899;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.18);
+}
+
+/* Colorful Options / Checkboxes Grid */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #f0f9ff 0%, #fdf2f8 100%);
+    border: 1.5px solid #e0e7ff;
+    padding: 12px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #312e81;
+    transition: all 0.2s ease;
+}
+
+.option-item:hover {
+    background: linear-gradient(135deg, #e0e7ff 0%, #fce7f3 100%);
+    border-color: #a855f7;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(168, 85, 247, 0.15);
+}
+
+.option-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #ec4899;
+    cursor: pointer;
+}
+
+/* Vibrant Gradient Submit Button */
+button[type="submit"],
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(90deg, #4f46e5 0%, #ec4899 50%, #f97316 100%);
+    color: #ffffff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 1.08rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(236, 72, 153, 0.35);
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button[type="submit"]:hover,
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(236, 72, 153, 0.45);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
