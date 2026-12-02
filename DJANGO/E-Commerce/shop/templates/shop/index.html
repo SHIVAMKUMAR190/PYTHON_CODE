@@ -1,0 +1,144 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyAwesomeCart - Shop</title>
+    <link rel="stylesheet" href="{% static 'shop/index.css' %}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">MyAwesomeCart</div>
+        <nav>
+            <a href="/shop/" class="active">Home</a>
+            <a href="/blog/">Blog</a>
+            <a href="/shop/about/">About Us</a>
+            <a href="/shop/tracker/">Tracker</a>
+            <a href="/shop/contact/">Contact Us</a>
+        </nav>
+        <div class="nav-actions">
+            <form action="/shop/search/" method="get" class="search-form">
+                <input type="text" name="search" placeholder="Search products...">
+                <button type="submit">Search</button>
+            </form>
+            <a href="/shop/checkout/" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <!-- Hero Sale Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="badge">MEGA TECH SALE • UP TO 40% OFF</span>
+            <h1>Upgrade Your Everyday Tech & Lifestyle</h1>
+            <p>Explore genuine laptops, accessories, fashion, and smart gadgets at unbeatable prices.</p>
+            <a href="#products" class="shop-now-btn">Explore Products ↓</a>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <main id="products" class="shop-container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-grid">
+
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=60" alt="Laptop">
+                    <span class="category-tag">Electronics</span>
+                </div>
+                <div class="product-info">
+                    <h3>ProBook 16 Ryzen AI Laptop</h3>
+                    <p class="desc">16-inch FHD+ display, 16GB RAM, 512GB NVMe SSD, lightweight metal body.</p>
+                    <div class="price-row">
+                        <span class="price">₹54,999</span>
+                        <span class="old-price">₹64,999</span>
+                    </div>
+                    <div class="card-btns">
+                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <a href="/shop/products/1" class="view-btn">Quick View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60" alt="Headphones">
+                    <span class="category-tag">Audio</span>
+                </div>
+                <div class="product-info">
+                    <h3>Studio Wireless ANC Headphones</h3>
+                    <p class="desc">Active noise cancellation, 40-hour battery backup, deep bass drivers.</p>
+                    <div class="price-row">
+                        <span class="price">₹2,499</span>
+                        <span class="old-price">₹3,999</span>
+                    </div>
+                    <div class="card-btns">
+                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <a href="/shop/products/2" class="view-btn">Quick View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60" alt="Smart Watch">
+                    <span class="category-tag">Wearables</span>
+                </div>
+                <div class="product-info">
+                    <h3>ChronoFit AMOLED Smart Watch</h3>
+                    <p class="desc">1.8-inch AMOLED display, SpO2 & heart rate monitor, IP68 water resistant.</p>
+                    <div class="price-row">
+                        <span class="price">₹1,899</span>
+                        <span class="old-price">₹2,999</span>
+                    </div>
+                    <div class="card-btns">
+                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <a href="/shop/products/3" class="view-btn">Quick View</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60" alt="Mechanical Keyboard">
+                    <span class="category-tag">Accessories</span>
+                </div>
+                <div class="product-info">
+                    <h3>RGB Mechanical Coding Keyboard</h3>
+                    <p class="desc">Tactile switches, compact 87-key layout, detachable USB-C braided cable.</p>
+                    <div class="price-row">
+                        <span class="price">₹2,199</span>
+                        <span class="old-price">₹3,199</span>
+                    </div>
+                    <div class="card-btns">
+                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
+                        <a href="/shop/products/4" class="view-btn">Quick View</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MyAwesomeCart • All Rights Reserved | Built with Django</p>
+    </footer>
+
+    <!-- Simple Cart Counter Script -->
+    <script>
+        let count = 0;
+        function addToCart() {
+            count++;
+            document.getElementById('cart-count').innerText = count;
+        }
+    </script>
+
+</body>
+</html>
