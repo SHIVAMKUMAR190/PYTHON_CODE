@@ -21,7 +21,7 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('shop.urls')),       # <-- Root URL (127.0.0.1:8000) par Shop khulega
+    path('', include('shop.urls')),      
     path('shop/', include('shop.urls')),
     path('blog/', include('blog.urls')),
 ]

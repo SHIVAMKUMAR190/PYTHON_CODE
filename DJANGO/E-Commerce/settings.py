@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-hz&=r2d^+f&8sd+1=&h@2h&v67lj%v5ki!yj-%o&3am2@i@y)b
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
