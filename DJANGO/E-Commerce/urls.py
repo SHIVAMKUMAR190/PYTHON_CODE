@@ -24,4 +24,5 @@ urlpatterns = [
     path('', include('shop.urls')),      
     path('shop/', include('shop.urls')),
     path('blog/', include('blog.urls')),
+    path("about/", include('about.urls')),
 ]

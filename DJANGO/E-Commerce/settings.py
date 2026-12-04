@@ -39,6 +39,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'shop',
     'blog',
+    'about',
 ]
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
