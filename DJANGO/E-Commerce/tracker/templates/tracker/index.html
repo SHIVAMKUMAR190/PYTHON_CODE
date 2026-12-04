@@ -1,0 +1,32 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyAwesomeCart - Order Tracker</title>
+    <link rel="stylesheet" href="{% static 'tracker/index.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">MyAwesomeCart <span>Tracker</span></div>
+        <nav>
+            <a href="/shop/">Shop</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About Us</a>
+            <a href="/tracker/" class="active">Tracker</a>
+            <a href="/shop/contact/">Contact</a>
+        </nav>
+    </header>
+
+    <main class="tracker-container">
+        <h1>Track Your Order</h1>
+        <p>Enter your Order ID and Email address to check your shipment status.</p>
+        <form class="tracker-form">
+            <input type="text" placeholder="Enter Order ID (e.g., #MAC1024)" required>
+            <input type="email" placeholder="Enter Registered Email" required>
+            <button type="submit">Track Order</button>
+        </form>
+    </main>
+</body>
+</html>

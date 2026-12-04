@@ -11,7 +11,7 @@ def index(request):
     return render(request, 'shop/index.html')
 
 def about(request):
-    return HttpResponse("We are at about")
+    return render(request,'tracker/index.html')
 
 def contact(request):
     return HttpResponse("We are at contact")

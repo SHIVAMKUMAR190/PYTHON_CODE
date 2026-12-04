@@ -23,5 +23,6 @@ urlpatterns = [
     path("shop/", include("shop.urls")),
     path("blog/", include("blog.urls")),
     path("about/", include("about.urls")),
+    path("tracker/",include("tracker.urls")),
     path("", include("shop.urls")),
 ]

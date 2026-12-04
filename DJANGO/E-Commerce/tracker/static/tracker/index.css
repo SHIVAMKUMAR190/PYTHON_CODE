@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #1e293b;
+}
+
+.navbar {
+    background-color: #0f172a;
+    color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.logo span {
+    color: #f59e0b;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: 500;
+}
+
+nav a:hover, nav a.active {
+    color: #38bdf8;
+}
+
+.tracker-container {
+    max-width: 550px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.tracker-container h1 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.tracker-container p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.tracker-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tracker-form input {
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.tracker-form button {
+    padding: 12px;
+    background-color: #0284c7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.tracker-form button:hover {
+    background-color: #0369a1;
+}
