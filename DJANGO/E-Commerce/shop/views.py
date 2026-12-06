@@ -11,13 +11,13 @@ def index(request):
     return render(request, 'shop/index.html')
 
 def about(request):
-    return render(request,'tracker/index.html')
+    return render(request,'about/index.html')
 
 def contact(request):
-    return HttpResponse("We are at contact")
+    return render(request,'contact/index.html')
 
 def tracker(request):
-    return HttpResponse("We are at tracker")
+    return render(request,'tracker/index.html')
 
 def search(request):
     return HttpResponse("We are at search")

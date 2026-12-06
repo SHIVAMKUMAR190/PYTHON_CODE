@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     'blog',
     'about',
     'tracker',
+    'contact'
 ]
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',

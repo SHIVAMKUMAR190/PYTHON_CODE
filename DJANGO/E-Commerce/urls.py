@@ -15,6 +15,8 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 
+
+
 from django.contrib import admin
 from django.urls import path, include
 
@@ -23,6 +25,7 @@ urlpatterns = [
     path("shop/", include("shop.urls")),
     path("blog/", include("blog.urls")),
     path("about/", include("about.urls")),
-    path("tracker/",include("tracker.urls")),
+    path("tracker/", include("tracker.urls")),
+    path("contact/", include("contact.urls")),
     path("", include("shop.urls")),
 ]

@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyAwesomeCart - Contact Us</title>
+    <link rel="stylesheet" href="{% static 'contact/index.css' %}">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">MyAwesomeCart <span>Support</span></div>
+        <nav>
+            <a href="/shop/">Shop</a>
+            <a href="/blog/">Blog</a>
+            <a href="/about/">About Us</a>
+            <a href="/tracker/">Tracker</a>
+            <a href="/contact/" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        <h1>Contact Us</h1>
+        <p>Have a question about your order or product? Send us a message below.</p>
+
+        {% if submitted %}
+            <div class="success-msg">
+                Thank you! Your message has been received. Our team will get back to you soon.
+            </div>
+        {% endif %}
+
+        <form action="/contact/" method="post" class="contact-form">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder="Enter Your Full Name" required>
+            <input type="email" name="email" placeholder="Enter Your Email Address" required>
+            <input type="tel" name="phone" placeholder="Enter Your Phone Number" required>
+            <textarea name="desc" rows="5" placeholder="How can we help you?" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+</body>
+</html>

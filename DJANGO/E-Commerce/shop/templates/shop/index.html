@@ -15,36 +15,84 @@
         <nav>
             <a href="/shop/" class="active">Home</a>
             <a href="/blog/">Blog</a>
-            <a href="/about">About Us</a>
+            <a href="/about/">About Us</a>
             <a href="/tracker/">Tracker</a>
-            <a href="/shop/contact/">Contact Us</a>
+            <a href="/contact/">Contact Us</a>
         </nav>
         <div class="nav-actions">
             <form action="/shop/search/" method="get" class="search-form">
                 <input type="text" name="search" placeholder="Search products...">
                 <button type="submit">Search</button>
             </form>
-            <a href="/shop/checkout/" class="cart-btn">Cart (<span id="cart-count">0</span>)</a>
+            <button class="cart-btn">Cart (0)</button>
         </div>
     </header>
+
+    <!-- Category Bar -->
+    <div class="category-bar">
+        <a href="#products" class="active">All Products</a>
+        <a href="#electronics">Laptops & Tech</a>
+        <a href="#audio">Audio & Headphones</a>
+        <a href="#wearables">Smart Watches</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#deals">Today's Deals</a>
+    </div>
 
     <!-- Hero Sale Banner -->
     <section class="hero">
         <div class="hero-content">
             <span class="badge">MEGA TECH SALE • UP TO 40% OFF</span>
             <h1>Upgrade Your Everyday Tech & Lifestyle</h1>
-            <p>Explore genuine laptops, accessories, fashion, and smart gadgets at unbeatable prices.</p>
-            <a href="#products" class="shop-now-btn">Explore Products ↓</a>
+            <p>Explore genuine laptops, accessories, fashion, and smart gadgets at unbeatable prices with fast delivery.</p>
+            <div class="hero-btns">
+                <a href="#products" class="shop-now-btn">Explore Products ↓</a>
+                <a href="#deals" class="secondary-btn">View Top Deals</a>
+            </div>
         </div>
     </section>
 
-    <!-- Featured Products Section -->
-    <main id="products" class="shop-container">
-        <h2 class="section-title">Featured Products</h2>
-        <div class="product-grid">
+    <!-- Trust / Benefits Strip -->
+    <section class="benefits-bar">
+        <div class="benefit-item">
+            <span>🚚</span>
+            <div>
+                <h4>Free Express Delivery</h4>
+                <p>On all orders above ₹499</p>
+            </div>
+        </div>
+        <div class="benefit-item">
+            <span>🛡️</span>
+            <div>
+                <h4>100% Genuine Products</h4>
+                <p>Official brand warranty included</p>
+            </div>
+        </div>
+        <div class="benefit-item">
+            <span>🔄</span>
+            <div>
+                <h4>7-Day Easy Replacement</h4>
+                <p>Hassle-free return & exchange</p>
+            </div>
+        </div>
+        <div class="benefit-item">
+            <span>🔒</span>
+            <div>
+                <h4>Secure Checkout</h4>
+                <p>UPI, Cards & Cash on Delivery</p>
+            </div>
+        </div>
+    </section>
 
-            <!-- Product Card 1 -->
-            <div class="product-card">
+    <!-- Featured Products Section (Row 1) -->
+    <main id="products" class="shop-container">
+        <div class="section-header">
+            <h2 class="section-title">Featured Products</h2>
+            <span class="item-count">Showing 8 Top Picks</span>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card" id="electronics">
                 <div class="product-img">
                     <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=60" alt="Laptop">
                     <span class="category-tag">Electronics</span>
@@ -53,18 +101,15 @@
                     <h3>ProBook 16 Ryzen AI Laptop</h3>
                     <p class="desc">16-inch FHD+ display, 16GB RAM, 512GB NVMe SSD, lightweight metal body.</p>
                     <div class="price-row">
-                        <span class="price">₹54,999</span>
-                        <span class="old-price">₹64,999</span>
+                        <span class="price">₹58,999</span>
+                        <span class="old-price">₹72,000</span>
                     </div>
-                    <div class="card-btns">
-                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
-                        <a href="/shop/products/1" class="view-btn">Quick View</a>
-                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
                 </div>
             </div>
 
-            <!-- Product Card 2 -->
-            <div class="product-card">
+            <!-- Product 2 -->
+            <div class="product-card" id="audio">
                 <div class="product-img">
                     <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=60" alt="Headphones">
                     <span class="category-tag">Audio</span>
@@ -73,72 +118,153 @@
                     <h3>Studio Wireless ANC Headphones</h3>
                     <p class="desc">Active noise cancellation, 40-hour battery backup, deep bass drivers.</p>
                     <div class="price-row">
-                        <span class="price">₹2,499</span>
-                        <span class="old-price">₹3,999</span>
+                        <span class="price">₹4,499</span>
+                        <span class="old-price">₹6,999</span>
                     </div>
-                    <div class="card-btns">
-                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
-                        <a href="/shop/products/2" class="view-btn">Quick View</a>
-                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
                 </div>
             </div>
 
-            <!-- Product Card 3 -->
-            <div class="product-card">
+            <!-- Product 3 -->
+            <div class="product-card" id="wearables">
                 <div class="product-img">
                     <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&auto=format&fit=crop&q=60" alt="Smart Watch">
                     <span class="category-tag">Wearables</span>
                 </div>
                 <div class="product-info">
                     <h3>ChronoFit AMOLED Smart Watch</h3>
-                    <p class="desc">1.8-inch AMOLED display, SpO2 & heart rate monitor, IP68 water resistant.</p>
+                    <p class="desc">1.8-inch AMOLED display, SpO2 & heart rate monitor, IP68 waterproof.</p>
                     <div class="price-row">
-                        <span class="price">₹1,899</span>
-                        <span class="old-price">₹2,999</span>
+                        <span class="price">₹2,999</span>
+                        <span class="old-price">₹4,999</span>
                     </div>
-                    <div class="card-btns">
-                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
-                        <a href="/shop/products/3" class="view-btn">Quick View</a>
-                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
                 </div>
             </div>
 
-            <!-- Product Card 4 -->
-            <div class="product-card">
+            <!-- Product 4 -->
+            <div class="product-card" id="accessories">
                 <div class="product-img">
-                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60" alt="Mechanical Keyboard">
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=500&auto=format&fit=crop&q=60" alt="Keyboard">
                     <span class="category-tag">Accessories</span>
                 </div>
                 <div class="product-info">
                     <h3>RGB Mechanical Coding Keyboard</h3>
-                    <p class="desc">Tactile switches, compact 87-key layout, detachable USB-C braided cable.</p>
+                    <p class="desc">Tactile switches, compact 87-key layout, detachable USB-C cable.</p>
                     <div class="price-row">
-                        <span class="price">₹2,199</span>
-                        <span class="old-price">₹3,199</span>
+                        <span class="price">₹3,299</span>
+                        <span class="old-price">₹4,500</span>
                     </div>
-                    <div class="card-btns">
-                        <button class="add-cart-btn" onclick="addToCart()">Add to Cart</button>
-                        <a href="/shop/products/4" class="view-btn">Quick View</a>
-                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
                 </div>
             </div>
 
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&auto=format&fit=crop&q=60" alt="Wireless Mouse">
+                    <span class="category-tag">Accessories</span>
+                </div>
+                <div class="product-info">
+                    <h3>ErgoPro Wireless Silent Mouse</h3>
+                    <p class="desc">Adjustable 3200 DPI sensor, dual Bluetooth & 2.4GHz USB receiver.</p>
+                    <div class="price-row">
+                        <span class="price">₹1,199</span>
+                        <span class="old-price">₹1,899</span>
+                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&auto=format&fit=crop&q=60" alt="Laptop Backpack">
+                    <span class="category-tag">Bags</span>
+                </div>
+                <div class="product-info">
+                    <h3>Anti-Theft 16" Laptop Backpack</h3>
+                    <p class="desc">Water-resistant fabric, padded laptop sleeve, built-in USB charging port.</p>
+                    <div class="price-row">
+                        <span class="price">₹1,499</span>
+                        <span class="old-price">₹2,499</span>
+                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&auto=format&fit=crop&q=60" alt="Bluetooth Speaker">
+                    <span class="category-tag">Audio</span>
+                </div>
+                <div class="product-info">
+                    <h3>BoomBox 20W Portable Speaker</h3>
+                    <p class="desc">360-degree stereo sound, IPX7 splashproof, 15-hour playtime.</p>
+                    <div class="price-row">
+                        <span class="price">₹2,199</span>
+                        <span class="old-price">₹3,499</span>
+                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=500&auto=format&fit=crop&q=60" alt="USB-C Hub">
+                    <span class="category-tag">Electronics</span>
+                </div>
+                <div class="product-info">
+                    <h3>7-in-1 Aluminum USB-C Hub</h3>
+                    <p class="desc">4K HDMI output, 100W PD fast charging, 3x USB 3.0 & SD card reader.</p>
+                    <div class="price-row">
+                        <span class="price">₹1,799</span>
+                        <span class="old-price">₹2,799</span>
+                    </div>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+            </div>
         </div>
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 MyAwesomeCart • All Rights Reserved | Built with Django</p>
-    </footer>
+    <!-- Mid-Page Promo Deal Banner -->
+    <section id="deals" class="promo-banner">
+        <div class="promo-content">
+            <span class="promo-tag">LIMITED TIME OFFER</span>
+            <h2>Student & Developer Tech Bundle</h2>
+            <p>Get flat ₹1,500 instant discount when you buy a Laptop + Mechanical Keyboard together.</p>
+            <a href="#products" class="promo-btn">Grab the Deal →</a>
+        </div>
+    </section>
 
-    <!-- Simple Cart Counter Script -->
-    {<script>
-        let count = 0;
-        function addToCart() {
-            count++;
-            document.getElementById('cart-count').innerText = count;
-        }
-    </script>  
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>MyAwesomeCart</h3>
+                <p>Your trusted destination for laptops, coding gear, audio gadgets, and everyday tech essentials.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="/shop/">Shop Home</a>
+                <a href="/blog/">Tech Blog</a>
+                <a href="/about/">About Us</a>
+                <a href="/tracker/">Order Tracker</a>
+                <a href="/contact/">Contact Support</a>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Care</h4>
+                <p>Email: support@myawesomecart.in</p>
+                <p>Mon – Sat: 9:00 AM – 7:00 PM</p>
+                <p>Lucknow, Uttar Pradesh, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 MyAwesomeCart. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
