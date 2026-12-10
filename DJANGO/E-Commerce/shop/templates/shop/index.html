@@ -227,7 +227,28 @@
                 </div>
             </div>
         </div>
-    </main>
+        {% comment %} product 9 {% endcomment %}
+        {% for item in product %}
+  <article class="db-product-card">
+    {% if item.image %}
+      <div class="db-product-img-wrap">
+        <img src="{{ item.image.url }}" alt="{{ item.product_name }}">
+      </div>
+    {% endif %}
+    <div class="db-product-body">
+      <h5 class="db-product-title">{{ item.product_name }}</h5>
+      <p class="db-product-desc">{{ item.desc }}</p>
+      <div class="db-product-price-row">
+        <span class="db-product-price">₹{{ item.price }}</span>
+        {% if item.old_price %}
+          <span class="db-product-old-price">₹{{ item.old_price }}</span>
+        {% endif %}
+      </div>
+      <button type="button" class="db-add-btn">Add to Cart</button>
+    </div>
+  </article>
+{% endfor %}
+</main>
 
     <!-- Mid-Page Promo Deal Banner -->
     <section id="deals" class="promo-banner">
