@@ -1,0 +1,48 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}MyAwesomeCart{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'shop/index.css' %}" />
+  {% block css %}{% endblock %}
+</head>
+<body>
+
+ 
+  {% block body %}{% endblock %}
+
+  <!-- Common Footer (har page par apne aap dikhega) -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>MyAwesomeCart</h3>
+        <p>
+          Your trusted destination for laptops, coding gear, audio gadgets,
+          and everyday tech essentials.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="/shop/">Shop Home</a>
+        <a href="/blog/">Tech Blog</a>
+        <a href="/about/">About Us</a>
+        <a href="/tracker/">Order Tracker</a>
+        <a href="/contact/">Contact Support</a>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <p>Email: support@myawesomecart.in</p>
+        <p>Mon - Sat: 9:00 AM - 7:00 PM</p>
+        <p>Lucknow, Uttar Pradesh, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MyAwesomeCart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  {% block js %}{% endblock %}
+</body>
+</html>
